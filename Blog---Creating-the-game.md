@@ -1,3 +1,4 @@
+# Intro
 This was a game I had wanted to make for a long time. It's a wait-your-turn RPG that's similar to the Mario and Luigi series rather than Final Fantasy, however I want to feature a multiplayer mode where players go based on their character's speed and turns are based on timing rather than waiting on other players. We'll see how that goes.
 
 
@@ -15,10 +16,10 @@ I researched how to save data between scenes in Unity and there was some dispute
 
 [[images/battle_one_enemy.png]]
 
-3/6/20 
+## 3/6/20 
 I have the game going to the battle scene from the overworld scene based on collision with an enemy, and the player and enemy show up in their respective places. A battle can be played out, where the player goes first then the enemy does. There is a win/loss functionality, but it doesn't go back to the previous scene yet. I've added a unit that can follow the player and be added to the party, but they don't appear in battle yet. I have a lot still to do. I didn't realize just how much work this was! Unity saves a lot of it, but there is still so much I have to do. Besides, I have a lot of refactoring to do too. I'm not quite sure which is the most efficient/effective way to handle transferring data, so I'll just have to keep this project Agile. It has been a lot of fun so far. 
 
-Update: 3/24/20
+## 3/24/20
 
 I managed to get multiple units working in battle with turns based off of their speed. I also can choose an enemy target, attack, dodge, and heal. The HUDS update as well, though there is no enemy HUD. 
 
